@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+data/bidmc_csv/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+.DS_Store
+Thumbs.db
